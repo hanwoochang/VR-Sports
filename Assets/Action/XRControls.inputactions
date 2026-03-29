@@ -1,0 +1,54 @@
+{
+    "name": "XRControls",
+    "maps": [
+        {
+            "name": "RightButton",
+            "id": "d455d20a-816d-43d6-8657-aed643f25233",
+            "actions": [
+                {
+                    "name": "RightButton",
+                    "type": "Button",
+                    "id": "92ed0444-9847-400f-a154-95e46ebefd90",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "LeftButton",
+                    "type": "Button",
+                    "id": "fd90a3a1-a363-4245-9c21-c1c50a1ac828",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "125ed062-9dae-49c4-8721-9a1a5c09bf86",
+                    "path": "<XRController>{RightHand}/{GripButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightButton",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "fbc1cc14-69eb-413c-879b-95506c9060ab",
+                    "path": "<XRController>{LeftHand}/{GripButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "LeftButton",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
